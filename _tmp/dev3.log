@@ -1,0 +1,53 @@
+
+  VITE v7.3.7  ready in 1514 ms
+
+  ➜  Local:   http://127.0.0.1:5186/
+  ➜  press h + enter to show help
+00:25:29 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:25:29 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:25:29 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/components/home/HomePage.tsx, /src/index.css
+00:25:29 [vite] (client) hmr update /src/index.css
+00:25:29 [vite] (client) hmr update /src/index.css
+00:25:29 [vite] (client) hmr update /src/index.css
+00:25:36 [vite] (client) hmr update /src/index.css
+00:26:24 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:37:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:50:10 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:50:10 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/game/GameplayHudWidgets.tsx, /src/index.css
+00:50:13 [vite] (client) hmr update /src/index.css
+00:50:13 [vite] (client) hmr update /src/index.css, /src/components/game/GameplayHudWidgets.tsx
+00:50:14 [vite] (client) hmr invalidate /src/components/game/Garage3DShowroom.tsx Could not Fast Refresh ("prewarmShowroomWebGLIdle" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+00:50:14 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+00:50:14 [vite] (client) hmr invalidate /src/components/game/GameplayHudWidgets.tsx Could not Fast Refresh ("hasDiscreteHudStructureChanged" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+00:50:14 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+00:50:44 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:50:44 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+00:50:44 [vite] (client) page reload _tmp/map.tsx
+00:51:07 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/TransientGameplayOverlays.tsx, /src/index.css
+00:53:46 [vite] (client) page reload _tmp/infinite.html
+00:54:08 [vite] (client) hmr update /_tmp/InfiniteQA.tsx
+00:54:08 [vite] (client) page reload _tmp/infinite.tsx
+00:54:08 [vite] (client) page reload _tmp/infinite.html
+01:16:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/TransientGameplayOverlays.tsx, /src/index.css
+01:16:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/TransientGameplayOverlays.tsx, /src/index.css
+01:16:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:09 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:10 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:10 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:37 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:16:37 [vite] (client) hmr update /src/index.css
+01:17:05 [vite] (client) page reload _tmp/rider.html
+01:18:11 [vite] (client) hmr update /_tmp/RiderQA.tsx
+01:18:11 [vite] (client) page reload _tmp/rider.tsx
+01:18:11 [vite] (client) page reload _tmp/rider.html
+01:26:45 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:26:45 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:26:45 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:27:13 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:27:13 [vite] (client) hmr update /src/components/RunnerCanvas.tsx, /src/index.css
+01:27:13 [vite] (client) hmr update /src/index.css
+01:27:41 [vite] (client) page reload _tmp/opening.html
+01:28:43 [vite] (client) hmr update /_tmp/OpeningQA.tsx
+01:28:43 [vite] (client) page reload _tmp/opening.tsx
+01:28:43 [vite] (client) page reload _tmp/opening.html

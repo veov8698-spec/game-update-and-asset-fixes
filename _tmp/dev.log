@@ -1,0 +1,21 @@
+
+  VITE v7.3.7  ready in 1426 ms
+
+  ➜  Local:   http://127.0.0.1:5186/
+  ➜  press h + enter to show help
+00:02:53 [vite] (client) page reload src/services/carameloModelLoader.ts
+00:03:28 [vite] (client) page reload src/services/carameloFallbackModel.ts
+00:04:15 [vite] (client) page reload src/services/carameloModelLoader.ts
+00:05:06 [vite] (client) page reload src/services/carameloWardrobe.ts
+00:05:06 [vite] (client) page reload src/services/carameloFallbackModel.ts
+00:05:06 [vite] (client) page reload _qa.ts
+00:06:11 [vite] (client) ✨ new dependencies optimized: three/examples/jsm/controls/OrbitControls.js
+00:06:11 [vite] (client) ✨ optimized dependencies changed. reloading
+00:08:56 [vite] (client) hmr update /src/index.css
+00:08:57 [vite] (client) hmr update /src/index.css, /src/components/shop/SkinPreview.tsx
+00:08:57 [vite] (client) page reload src/services/carameloWardrobe.ts
+00:08:57 [vite] (client) hmr update /src/index.css, /src/App.tsx, /src/components/common/ErrorBoundary.tsx, /src/components/player/PublicGamerProfileModal.tsx, /src/components/layout/Footer.tsx, /src/components/common/DailyMissionBanner.tsx, /src/components/Navbar.tsx, /src/components/common/PWAInstallModal.tsx, /src/components/legal/CookieBanner.tsx, /src/components/legal/LegalModal.tsx, /src/components/auth/AuthModal.tsx, /src/components/player/ProfilePhotoSelectorModal.tsx, /src/components/common/CartoonWoodUI.tsx, /src/components/home/HomePage.tsx, /src/components/game/MarketingPortalModal.tsx, /src/components/shop/SkinStorePage.tsx, /src/components/payment/PixCheckoutModal.tsx, /src/components/shop/SkinPreview.tsx
+00:08:57 [vite] (client) hmr update /src/components/shop/SkinStorePage.tsx, /src/index.css
+00:08:57 [vite] (client) hmr update /src/App.tsx, /src/components/common/ErrorBoundary.tsx, /src/components/player/PublicGamerProfileModal.tsx, /src/components/layout/Footer.tsx, /src/components/common/DailyMissionBanner.tsx, /src/components/Navbar.tsx, /src/components/common/PWAInstallModal.tsx, /src/components/legal/CookieBanner.tsx, /src/components/legal/LegalModal.tsx, /src/components/auth/AuthModal.tsx, /src/components/player/ProfilePhotoSelectorModal.tsx, /src/components/common/CartoonWoodUI.tsx, /src/components/home/HomePage.tsx, /src/components/game/MarketingPortalModal.tsx, /src/components/shop/SkinStorePage.tsx, /src/components/payment/PixCheckoutModal.tsx, /src/components/shop/SkinPreview.tsx, /src/index.css
+00:08:57 [vite] (client) hmr update /src/index.css, /src/App.tsx, /src/components/common/ErrorBoundary.tsx, /src/components/player/PublicGamerProfileModal.tsx, /src/components/layout/Footer.tsx, /src/components/common/DailyMissionBanner.tsx, /src/components/Navbar.tsx, /src/components/common/PWAInstallModal.tsx, /src/components/legal/CookieBanner.tsx, /src/components/legal/LegalModal.tsx, /src/components/auth/AuthModal.tsx, /src/components/player/ProfilePhotoSelectorModal.tsx, /src/components/common/CartoonWoodUI.tsx, /src/components/home/HomePage.tsx, /src/components/game/MarketingPortalModal.tsx, /src/components/shop/SkinStorePage.tsx, /src/components/payment/PixCheckoutModal.tsx, /src/components/shop/SkinPreview.tsx
+00:09:29 [vite] (client) page reload src/services/carameloModelLoader.ts

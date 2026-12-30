@@ -1,0 +1,82 @@
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\game\TropicalVilaRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+13:00:04 [vite] (client) Pre-transform error: Failed to resolve import "./race.css" from "src/components/game/RunResult.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/lexke/Downloads/game-update-and-asset-fixes/src/components/game/RunResult.tsx:4:7
+  3  |  import { Award, ChevronDown, Clock3, Coins, Download, Expand, Home, RotateCcw, Route, Share2, Star, Trophy } from "lu...
+  4  |  import { useI18n } from "../../i18n";
+  5  |  import "./race.css";
+     |          ^
+  6  |  export function RunResult(p) {
+  7  |    _s();
+13:00:04 [vite] Internal server error: Failed to resolve import "./race.css" from "src/components/game/RunResult.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/lexke/Downloads/game-update-and-asset-fixes/src/components/game/RunResult.tsx:4:7
+  3  |  import { Award, ChevronDown, Clock3, Coins, Download, Expand, Home, RotateCcw, Route, Share2, Star, Trophy } from "lu...
+  4  |  import { useI18n } from "../../i18n";
+  5  |  import "./race.css";
+     |          ^
+  6  |  export function RunResult(p) {
+  7  |    _s();
+      at TransformPluginContext._formatLog (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29250:43)
+      at TransformPluginContext.error (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29247:14)
+      at normalizeUrl (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27370:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27428:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27396:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29048:14)
+      at async loadAndTransform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:22914:26)
+      at async viteTransformMiddleware (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:24790:20)
+13:02:05 [vite] (client) Pre-transform error: Failed to resolve import "./race.css" from "src/components/game/RunResult.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/lexke/Downloads/game-update-and-asset-fixes/src/components/game/RunResult.tsx:4:7
+  3  |  import { Award, ChevronDown, Clock3, Coins, Download, Expand, Home, RotateCcw, Route, Share2, Star, Trophy } from "lu...
+  4  |  import { useI18n } from "../../i18n";
+  5  |  import "./race.css";
+     |          ^
+  6  |  export function RunResult(p) {
+  7  |    _s();
+13:02:05 [vite] Internal server error: Failed to resolve import "./race.css" from "src/components/game/RunResult.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/lexke/Downloads/game-update-and-asset-fixes/src/components/game/RunResult.tsx:4:7
+  3  |  import { Award, ChevronDown, Clock3, Coins, Download, Expand, Home, RotateCcw, Route, Share2, Star, Trophy } from "lu...
+  4  |  import { useI18n } from "../../i18n";
+  5  |  import "./race.css";
+     |          ^
+  6  |  export function RunResult(p) {
+  7  |    _s();
+      at TransformPluginContext._formatLog (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29250:43)
+      at TransformPluginContext.error (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29247:14)
+      at normalizeUrl (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27370:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27428:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:27396:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:29048:14)
+      at async loadAndTransform (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:22914:26)
+      at async viteTransformMiddleware (file:///C:/Users/lexke/Downloads/game-update-and-asset-fixes/node_modules/vite/dist/node/chunks/config.js:24790:20)
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerDustQA.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerDustQA.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\src\components\RunnerCanvas.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\lexke\Downloads\game-update-and-asset-fixes\_tmp\previewRunner.tsx as it exceeds the max of 500KB.

@@ -1,0 +1,11 @@
+import * as THREE from 'three';
+import { createCarameloInstance } from './src/services/carameloModelLoader';
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1200, 600); document.body.appendChild(r.domElement); r.setScissorTest(true);
+const s = new THREE.Scene(); s.background = new THREE.Color(0xbfd8ea);
+s.add(new THREE.HemisphereLight(0xffffff, 0x88775a, 2.0));
+(async()=>{ const i:any = await createCarameloInstance('caramelo_default',{targetHeight:0.85}); s.add(i.root ?? i.group);
+ for(let k=0;k<14;k++) i.update?.(1/30,1,true);
+ const c = new THREE.PerspectiveCamera(22, 1, 0.1, 100);
+ [[1.0,1.5,1.3],[0,2.6,0.6]].forEach((p,n)=>{c.position.set(p[0],p[1],p[2]); c.lookAt(0,0.55,-0.1); r.setViewport(n*600,0,600,600); r.setScissor(n*600,0,600,600); r.render(s,c);});
+})();
+setTimeout(()=>{ const out:string[]=[]; s.traverse((o:any)=>{ if(o.isMesh) out.push(o.name+' v='+o.visible+' tri='+(o.geometry.index?.count??0)/3+' side='+o.material.side)}); console.log(out.join(' ; ').slice(0,195)); },3000);

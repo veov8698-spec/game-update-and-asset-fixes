@@ -1,0 +1,152 @@
+
+.race-hud,.run-result,.race-target {
+  font-family: Fredoka, system-ui, sans-serif;
+  color:#fffced;
+  font-variant-numeric:tabular-nums;
+  line-height:1.15;
+  font-weight:650;
+  text-shadow:none;
+}
+.race-hud {
+  position:absolute; inset:max(10px,env(safe-area-inset-top)) 0 auto;
+  display:grid;justify-items:center;gap:6px;z-index:20;pointer-events:none;
+}
+.race-band,.race-progress,.race-target {
+  background:linear-gradient(125deg,#0b392fec,#09261ff0);
+  border:1px solid #caffdc42;box-shadow:0 4px 14px #071d2440,inset 0 1px #ffffff12;
+  border-radius:22px;
+}
+.race-band,.race-controls,.race-life,.race-numbers,.race-band span,.race-target {
+  display:flex;align-items:center;justify-content:center;white-space:nowrap;
+}
+.race-band {--gap:clamp(8px,2vw,21px);gap:var(--gap);padding:6px 7px 6px 13px;font-size:19px}
+.race-band svg {width:19px;height:19px;flex:none}
+.race-life,.race-controls {gap:6px}
+.race-life img {width:38px;height:38px;object-fit:contain;border-radius:50%;background:#ffdf88}
+.race-life small {opacity:.75}
+.race-life svg {margin-right:4px}
+.race-infinite,.race-numbers span:first-child svg {color:#95e6c1}
+.race-numbers {gap:var(--gap);border-inline:1px solid #ffffff35;padding-inline:var(--gap)}
+.race-numbers span,.race-target {gap:5px}
+.race-numbers span:nth-child(2) svg,.race-life span:nth-last-child(2) svg:not(:first-child) {color:#ffdb73}
+.race-cash img {width:25px;height:25px}
+.race-cash span {font:inherit!important;color:#ffe292!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+.race-cash .items-baseline {position:relative}
+.race-cash .items-baseline span+span {position:absolute;right:0;top:160%;background:#163a31;border-radius:9px;padding:3px}
+.race-controls button,.run-actions>button,.run-actions summary {display:flex;align-items:center;justify-content:center;background:#ffdf79;border-radius:15px;color:#153c30;cursor:pointer}
+.race-controls button {width:40px;height:40px;pointer-events:auto}
+.race-hud.opacity-0 button {pointer-events:none}
+.race-controls button:last-child,.run-actions summary {background:#ffffff19;color:#def6e7}
+.race-controls button svg {color:inherit;stroke:currentColor}
+.race-progress {font-size:11px;width:min(80vw,312px);padding:7px 16px;border-radius:14px}
+.race-progress>div:first-child {display:flex;justify-content:space-between}
+.race-progress>div+div {background:#ffffff29;margin-top:4px}
+.race-progress>div+div,.race-progress>div+div div {height:4px;border-radius:4px}
+.race-target {padding:4px 9px;font-size:13px}
+@media(max-width:650px) {
+  .race-band {font-size:clamp(12px,3.6vw,16px);--gap:1.35vw;padding:4px 4px 4px 8px;border-radius:16px}
+  .race-life img,.race-infinite {display:none}
+  .race-band svg,.race-cash img {width:15px;height:15px}
+  .race-controls button {width:34px;height:36px;border-radius:12px}
+  .race-life,.race-controls,.race-numbers span,.race-cash .relative.flex {gap:3px}
+  .race-numbers {display:grid;grid-template-columns:auto auto;gap:2px 6px}
+  .race-numbers span:nth-child(3) {grid-column:1/-1}
+}
+@media(max-width:420px) {
+  .race-numbers {display:flex;flex-direction:column;align-items:start}
+  .race-life small {display:none}
+}
+.run-result {
+  flex:none;margin:auto;width:min(434px,100%);overflow:hidden;
+  background:linear-gradient(160deg,#154f40,#092d27 65%,#082820);
+  border:1px solid #c6ffdf45;border-radius:26px;text-align:center;
+  box-shadow:0 18px 66px #00160f80;
+}
+.run-shot {display:block;position:relative;width:100%;aspect-ratio:16/9;max-height:29dvh;overflow:hidden}
+.run-shot img {width:100%;height:100%;object-fit:cover;object-position:50% 53%}
+.run-shot svg {position:absolute;right:13px;top:12px;padding:8px;width:34px;height:34px;background:#082820ac;border-radius:50%}
+.run-body {padding:20px 6% 10px;display:grid;gap:10px}
+.run-body small,.run-stats dt,.run-score span,.run-details {font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a3dec4}
+.run-body h2 {font-size:clamp(21px,5.8vw,27px);margin:4px 0;font-weight:700}
+.run-body p {font-size:13px;font-weight:500;color:#daefe5}
+.run-score,.run-best,.run-stars,.run-stats dt,.run-body button,.run-actions,.run-body nav {display:flex;align-items:center;justify-content:center;gap:7px}
+.run-score {color:#ffdc78;align-items:baseline}
+.run-score strong {font-size:clamp(38px,6dvh,55px);line-height:1;font-weight:700}
+.run-score span,.run-best {color:#ffe196}
+.run-best,.run-body nav {font-size:12px}
+.run-stars {gap:4px}
+.run-stats {display:grid;grid-template-columns:repeat(3,1fr);background:#ffffff0d;border-radius:16px;padding:14px 0;margin-top:4px}
+.run-stats div+div {border-left:1px solid #ffffff24}
+.run-stats dt {font-size:10px;letter-spacing:.04em;gap:4px}
+.run-stats svg,.run-body nav svg {width:15px;height:15px}
+.run-stats dd {font-size:20px;margin-top:5px}
+.run-details {padding:7px}
+.run-details[aria-expanded=true] svg {transform:rotate(180deg)}
+.run-more div {display:flex;justify-content:space-between;gap:8px;padding:7px;border-top:1px solid #ffffff1c;font-size:12px;text-align:left}
+.run-more dd {text-align:right;color:#ffdf86}
+.run-actions>button {height:50px;flex:1;font-size:15px;box-shadow:inset 0 -3px #c78a3440}
+.run-actions details {position:relative}
+.run-actions summary {width:50px;height:50px;list-style:none}
+.run-share {position:absolute;right:0;bottom:110%;background:#174c40;border:1px solid #ffffff40;border-radius:14px;box-shadow:0 6px 18px #0006;padding:6px}
+.run-share button,.run-body nav button {padding:12px 6px;flex:1;border-radius:12px}
+.run-share button {width:160px;font-size:14px}
+.run-body button:hover,.run-actions summary:hover,.race-control:hover {filter:brightness(1.1);box-shadow:inset 0 0 0 80px #ffffff12}
+@media(max-height:700px),(max-width:380px) {
+  .run-body {padding:10px 4% 5px;gap:5px}
+  .run-shot {max-height:25dvh}
+  .run-stats {padding:8px 0}
+  .run-body nav {font-size:10px;gap:0}
+  .run-stats dt {font-size:9px}
+}
+
+.road-touch-guide {
+  position:fixed; left:0; top:0; z-index:8; pointer-events:none; opacity:0;
+  width:80px; height:6px; border-radius:8px; background:#052f29cc;
+  border:1px solid #fcf5daaa; box-shadow:0 2px 8px #02141266;
+  transition:opacity 90ms, border-color 110ms, box-shadow 110ms; will-change:transform;
+}
+.road-touch-guide i {
+  position:absolute; top:-4px; left:33px; width:12px; height:12px;
+  border:2px solid #fff6cf; background:#ffc83b; border-radius:50%;
+  box-shadow:0 1px 5px #082e27; transform:translateX(var(--steer-x,0px));
+  transition:background-color 100ms, transform 36ms linear;
+}
+.road-touch-guide[data-gesture="jump"] {
+  border-color:#86efac;
+  box-shadow:0 0 12px #22c55ecc;
+}
+.road-touch-guide[data-gesture="jump"] i {
+  background:#4ade80;
+  transform:translateX(var(--steer-x,0px)) translateY(-4px) scale(1.18);
+}
+.road-touch-guide[data-gesture="roll"] {
+  border-color:#fdba74;
+  box-shadow:0 0 12px #f97316cc;
+}
+.road-touch-guide[data-gesture="roll"] i {
+  background:#fb923c;
+  transform:translateX(var(--steer-x,0px)) translateY(4px) scale(1.12);
+}
+.road-steering-pad {
+  position:relative; display:flex; gap:5px; padding:4px; background:#062c27e0;
+  border:2px solid #ffe4a2; border-radius:42px;
+  box-shadow:0 5px 0 #031917,0 8px 16px #0006;
+  user-select:none; touch-action:none; -webkit-touch-callout:none;
+}
+.road-steering-pad::after {
+  content:''; position:absolute; left:50%; top:24%; bottom:24%; width:2px;
+  transform:translateX(-50%); border-radius:2px; background:#ffe4a244; pointer-events:none;
+}
+.road-steering-pad button {
+  width:clamp(60px,16.5vw,74px); height:clamp(64px,17.5vw,76px); display:grid;
+  place-items:center; background:linear-gradient(#2e8063,#095041);
+  color:#fff3ba; border-radius:34px 12px 12px 34px; touch-action:none;
+  box-shadow:inset 0 2px 0 #ffffff40; -webkit-tap-highlight-color:transparent;
+  transition:transform 65ms ease-out, background-color 65ms ease-out;
+}
+.road-steering-pad button:last-child {border-radius:12px 34px 34px 12px}
+.road-steering-pad svg {width:38px;height:38px;stroke-width:3.6;pointer-events:none}
+.road-steering-pad button[aria-pressed=true] {
+  background:#ffd45d; color:#073b30; transform:scale(0.95);
+  box-shadow:inset 0 3px 6px #86460059, 0 0 14px #ffd45d75;
+}

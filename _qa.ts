@@ -1,0 +1,14 @@
+import * as THREE from 'three';
+import { createCarameloInstance, CARAMELO_CATALOG } from './src/services/carameloModelLoader';
+const q = new URLSearchParams(location.search);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1200, 800); document.body.appendChild(r.domElement);
+r.setScissorTest(true);
+const list = CARAMELO_CATALOG.slice(+(q.get('from')??0), +(q.get('to')??12));
+const s = new THREE.Scene(); s.background = new THREE.Color(0xbfd8ea);
+s.add(new THREE.HemisphereLight(0xffffff, 0x88775a, 2.0)); const d = new THREE.DirectionalLight(0xffffff, 1.2); d.position.set(2,4,3); s.add(d);
+const c = new THREE.PerspectiveCamera(30, 1.0, 0.1, 100); c.position.set(1.7, 0.9, q.has("front") ? -1.7 : 1.7); c.lookAt(0,0.4,0);
+(async()=>{ for (let i=0;i<list.length;i++){ try{ const inst:any = await createCarameloInstance(list[i].id,{targetHeight:0.85});
+ const root = inst.root ?? inst.group; s.add(root);
+ const t = +(q.get('t')??0); for(let k=0;k<t;k++) inst.update?.(1/30, 1, true);
+ const x=(i%4)*300, y=800-(Math.floor(i/4)+1)*266; r.setViewport(x,y,300,266); r.setScissor(x,y,300,266); r.render(s,c); s.remove(root);
+ }catch(e){console.log('ERR',list[i].id,String(e))} } console.log('done', CARAMELO_CATALOG.length) })();

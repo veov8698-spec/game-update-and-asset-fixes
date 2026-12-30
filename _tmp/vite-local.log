@@ -1,0 +1,258 @@
+
+  VITE v7.3.7  ready in 1327 ms
+
+  ➜  Local:   http://127.0.0.1:5186/
+  ➜  press h + enter to show help
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:38:19 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+12:38:48 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:42:05 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+12:42:06 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:42:06 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:42:06 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:42:06 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+12:42:06 [vite] (client) hmr update /src/index.css
+13:00:02 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+13:02:03 [vite] (client) hmr update /src/index.css, /src/components/game/GameplayHudWidgets.tsx
+13:02:04 [vite] (client) hmr invalidate /src/components/game/GameplayHudWidgets.tsx Could not Fast Refresh ("hasDiscreteHudStructureChanged" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+13:02:04 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+13:02:49 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/TransientGameplayOverlays.tsx, /src/components/RunnerCanvas.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/game/GameplayHudWidgets.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:03:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:04:06 [vite] (client) hmr invalidate /src/components/game/GameplayHudWidgets.tsx Could not Fast Refresh ("hasDiscreteHudStructureChanged" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+13:04:06 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+13:04:49 [vite] (client) page reload _tmp/look.html
+13:05:10 [vite] (client) hmr update /src/index.css, /src/components/game/RunResult.tsx
+13:05:10 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/game/GameplayHudWidgets.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+13:07:05 [vite] (client) hmr update /src/index.css, /src/components/game/RunResult.tsx
+13:07:07 [vite] (client) hmr invalidate /src/components/game/GameplayHudWidgets.tsx Could not Fast Refresh ("hasDiscreteHudStructureChanged" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+13:07:07 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx, /_tmp/look.tsx
+13:08:01 [vite] (client) page reload _tmp/look.html
+13:08:01 [vite] (client) hmr update /_tmp/look.tsx
+13:15:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:15:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:15:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:15:45 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+13:15:45 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:15:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:16:11 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:16:11 [vite] (client) page reload _tmp/dusk.html
+13:18:24 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:18:25 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:18:25 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+13:18:25 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:18:25 [vite] (client) hmr update /src/index.css
+13:18:44 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+13:18:44 [vite] (client) hmr update /src/index.css
+13:19:47 [vite] (client) page reload _tmp/dusk.tsx
+13:19:47 [vite] (client) page reload _tmp/dusk.html
+13:31:28 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+13:31:28 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx
+13:31:29 [vite] (client) hmr invalidate /src/components/game/Garage3DShowroom.tsx Could not Fast Refresh ("prewarmShowroomWebGLIdle" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+13:31:29 [vite] (client) hmr update /src/components/game/TropicalVilaRunner.tsx
+13:32:12 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:33:06 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:33:10 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+13:33:38 [vite] (client) page reload _tmp/pilot.html
+13:33:38 [vite] (client) page reload _tmp/flare.html
+13:35:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:35:46 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx
+13:35:49 [vite] (client) page reload src/game/builders.ts
+13:35:49 [vite] (client) page reload _tmp/flare.tsx
+13:36:45 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+13:36:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerDustQA.tsx
+13:37:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerDustQA.tsx
+13:37:19 [vite] (client) page reload _tmp/flare.html
+13:37:19 [vite] (client) page reload _tmp/flare.tsx
+13:37:19 [vite] (client) page reload _tmp/pilot.html
+13:37:19 [vite] (client) page reload _tmp/pilot.tsx
+14:21:00 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:21:01 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:23:26 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:33:48 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:33:49 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:33:49 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:33:49 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /src/components/game/Garage3DShowroom.tsx
+14:35:31 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:38:09 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:44:25 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:46:38 [vite] (client) hmr update /src/index.css
+14:51:09 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+14:51:09 [vite] (client) hmr update /src/index.css
+15:52:02 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+15:52:03 [vite] (client) page reload src/services/devicePerformance.ts
+15:52:03 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+15:54:45 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:45:18 [vite] (client) page reload src/services/devicePerformance.ts
+16:45:18 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:45:19 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:45:20 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:45:20 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+16:45:20 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:51:13 [vite] (client) page reload src/services/devicePerformance.ts
+16:51:14 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:51:14 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+16:51:14 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:51:15 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:51:15 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+16:51:15 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+16:51:29 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+16:58:23 [vite] (client) hmr update /src/index.css, /src/components/game/TransientGameplayOverlays.tsx
+16:58:24 [vite] (client) hmr update /src/App.tsx, /src/components/common/DailyMissionBanner.tsx, /src/components/player/PublicGamerProfileModal.tsx, /src/components/layout/Footer.tsx, /src/components/legal/CookieBanner.tsx, /src/components/common/PWAInstallModal.tsx, /src/components/Navbar.tsx, /src/components/legal/LegalModal.tsx, /src/components/auth/AuthModal.tsx, /src/components/player/ProfilePhotoSelectorModal.tsx, /src/components/home/HomePage.tsx, /src/components/game/MarketingPortalModal.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game3d/GalleryModal.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/game/PowersShopModal.tsx, /src/components/RunnerCanvas.tsx, /src/index.css
+16:58:24 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+16:58:24 [vite] (client) hmr update /src/App.tsx, /src/components/common/DailyMissionBanner.tsx, /src/components/player/PublicGamerProfileModal.tsx, /src/components/layout/Footer.tsx, /src/components/legal/CookieBanner.tsx, /src/components/common/PWAInstallModal.tsx, /src/components/Navbar.tsx, /src/components/legal/LegalModal.tsx, /src/components/auth/AuthModal.tsx, /src/components/player/ProfilePhotoSelectorModal.tsx, /src/components/home/HomePage.tsx, /src/components/game/MarketingPortalModal.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game3d/GalleryModal.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/game/PowersShopModal.tsx, /src/components/RunnerCanvas.tsx, /src/index.css
+16:58:24 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+16:58:24 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:58:25 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:58:25 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+16:58:27 [vite] (client) hmr invalidate /src/components/game/MarketingPortalModal.tsx Could not Fast Refresh ("getActiveAd" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+16:58:27 [vite] (client) hmr update /src/App.tsx, /src/components/game/TropicalVilaRunner.tsx
+16:58:37 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:03:44 [vite] (client) page reload src/services/devicePerformance.ts
+17:03:45 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:03:45 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx
+17:03:45 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:03:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:04:31 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:04:31 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:04:31 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:04:32 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:04:32 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+17:04:50 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:04:51 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:07:54 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:07:55 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:07:55 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:16:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:16:47 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:16:48 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:16:48 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:17:23 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:17:23 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:17:23 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:17:24 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:17:24 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:24:42 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:24:43 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:24:43 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:24:44 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:24:44 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:24:44 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:28:09 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:28:10 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/Garage3DShowroom.tsx, /src/components/RunnerCanvas.tsx
+17:28:10 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:28:21 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:51:23 [vite] (client) page reload _tmp/mobile.html
+17:51:23 [vite] (client) page reload _tmp/mobileFrame.html
+17:54:23 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/TransientGameplayOverlays.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+17:54:23 [vite] (client) page reload src/services/devicePerformance.ts
+17:54:23 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+17:54:23 [vite] (client) hmr update /src/index.css
+17:55:02 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:55:11 [vite] (client) hmr update /_tmp/previewRunner.tsx
+17:55:11 [vite] (client) page reload _tmp/mobile.tsx
+17:55:11 [vite] (client) page reload _tmp/mobile.html
+17:55:11 [vite] (client) page reload _tmp/mobileFrame.html
+17:56:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:56:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:56:46 [vite] (client) hmr update /src/index.css, /_tmp/previewRunner.tsx
+17:56:46 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+17:57:10 [vite] (client) hmr update /src/index.css
+17:57:10 [vite] (client) hmr update /_tmp/previewRunner.tsx
+17:57:10 [vite] (client) hmr update /_tmp/previewRunner.tsx
+17:57:10 [vite] (client) page reload _tmp/mobile.tsx
+17:57:11 [vite] (client) page reload _tmp/mobile.html
+17:57:11 [vite] (client) page reload _tmp/mobileFrame.html
+17:59:00 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+17:59:00 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+17:59:00 [vite] (client) hmr update /src/index.css, /_tmp/previewRunner.tsx
+17:59:00 [vite] (client) hmr update /src/index.css
+17:59:01 [vite] (client) hmr update /_tmp/previewRunner.tsx
+17:59:01 [vite] (client) page reload _tmp/mobile.tsx
+17:59:01 [vite] (client) page reload _tmp/mobile.html
+17:59:01 [vite] (client) page reload _tmp/mobileFrame.html
+18:00:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:00:52 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:00:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:00:52 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:00:52 [vite] (client) page reload _tmp/mobile.tsx
+18:00:52 [vite] (client) page reload _tmp/mobile.html
+18:00:52 [vite] (client) page reload _tmp/mobileFrame.html
+18:02:17 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:02:17 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:02:17 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:02:17 [vite] (client) hmr update /src/index.css
+18:02:18 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:02:18 [vite] (client) page reload _tmp/mobile.tsx
+18:02:18 [vite] (client) page reload _tmp/mobile.html
+18:02:18 [vite] (client) page reload _tmp/mobileFrame.html
+18:03:15 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:03:51 [vite] (client) hmr update /src/index.css, /src/components/home/HomePage.tsx, /src/components/game/TropicalVilaRunner.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:04:20 [vite] (client) page reload _tmp/mobileFrame.html
+18:04:20 [vite] (client) page reload _tmp/mobile.tsx
+18:04:20 [vite] (client) page reload _tmp/mobile.html
+18:04:20 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:19:59 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+18:19:59 [vite] (client) page reload src/game/rules.ts
+18:19:59 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:19:59 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:20:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:20:52 [vite] (client) page reload src/game/builders.ts
+18:20:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:20:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:20:52 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:21:58 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+18:21:58 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:21:58 [vite] (client) hmr update /src/components/game/race.css
+18:21:58 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:21:59 [vite] (client) page reload _tmp/mobile.html
+18:21:59 [vite] (client) page reload _tmp/mobile.tsx
+18:21:59 [vite] (client) page reload _tmp/mobileFrame.html
+18:22:16 [vite] (client) page reload _tmp/shots.html
+18:24:28 [vite] (client) hmr update /src/index.css
+18:24:40 [vite] (client) page reload _tmp/mobileFrame.html
+18:24:40 [vite] (client) page reload _tmp/mobile.html
+18:24:40 [vite] (client) page reload _tmp/mobile.tsx
+18:24:40 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:24:40 [vite] (client) page reload _tmp/shots.html
+18:24:40 [vite] (client) page reload _tmp/shots.tsx
+18:30:09 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/DragTutorialOverlay.tsx, /src/components/RunnerCanvas.tsx
+18:30:09 [vite] (client) page reload src/game/rules.ts
+18:31:02 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:32:23 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+18:32:23 [vite] (client) hmr update /src/index.css, /src/components/game/ControlSchemeModal.tsx
+18:32:23 [vite] (client) hmr update /src/components/game/race.css
+18:33:10 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:33:10 [vite] (client) page reload _tmp/mobile.html
+18:33:10 [vite] (client) page reload _tmp/mobile.tsx
+18:33:10 [vite] (client) page reload _tmp/mobileFrame.html
+18:33:10 [vite] (client) hmr update /_tmp/previewRunner.tsx
+18:46:53 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx, /src/components/game/DragTutorialOverlay.tsx, /src/components/RunnerCanvas.tsx, /_tmp/previewRunner.tsx
+18:46:53 [vite] (client) hmr update /src/components/game/SteeringPad.tsx, /src/index.css
+18:47:51 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:48:51 [vite] (client) hmr update /src/index.css, /src/components/game/TropicalVilaRunner.tsx
+18:48:51 [vite] (client) hmr update /src/index.css, /src/components/game/ControlSchemeModal.tsx
+18:48:52 [vite] (client) hmr update /src/index.css, /src/components/game/DragTutorialOverlay.tsx
+18:48:52 [vite] (client) hmr update /src/components/game/race.css
+18:48:53 [vite] (client) page reload index.html
+18:49:10 [vite] (client) hmr update /src/index.css
+18:59:24 [vite] (client) hmr update /src/index.css, /src/components/RunnerCanvas.tsx
+18:59:25 [vite] (client) hmr update /src/components/game/SteeringPad.tsx, /src/index.css
+20:02:11 [vite] vite.config.ts changed, restarting server...
+20:02:11 [vite] server restarted.
+20:08:23 [vite] vite.config.ts changed, restarting server...
+20:08:24 [vite] server restarted.

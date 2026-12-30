@@ -1,0 +1,2 @@
+src/components/game/RunResult.tsx(58,90): error TS18048: 'p.stars' is possibly 'undefined'.
+src/components/game/RunResult.tsx(58,130): error TS18048: 'p.stars' is possibly 'undefined'.
